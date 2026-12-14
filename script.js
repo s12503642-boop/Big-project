@@ -4,7 +4,7 @@ let products = [
   { name: "Handles", image: "images/Handles.jpeg" },
   { name: "Hinges", image: "images/Hinges.jpeg" },
   { name: "Accessories", image: "images/Accessories.jpeg" },
-  { name: "screws", image: "images/screws.jpeg" }
+  { name: "Screws", image: "images/Screws.jpeg" }
 ];
 // 2. The empty box in HTML
 let $shop = document.querySelector("#shop");
@@ -26,3 +26,4 @@ for (let i = 0; i < products.length; i++) {
   $card.appendChild($img);
   $card.appendChild($name);
   $shop.appendChild($card);}
+
