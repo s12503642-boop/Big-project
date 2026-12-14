@@ -23,6 +23,23 @@ for (let i = 0; i < products.length; i++) {
   $name.innerText = products[i].name;
 
   
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
   $card.appendChild($img);
   $card.appendChild($name);
   $shop.appendChild($card);}
