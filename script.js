@@ -43,4 +43,39 @@ for (let i = 0; i < products.length; i++) {
   $card.appendChild($img);
   $card.appendChild($name);
   $shop.appendChild($card);}
+// Jana's Work: Search and Filter Functions
+function openCategory(category) {
+  window.location.href = "products.html?category=" + category;
+}
 
+// 7. The category buttons
+let $allBtn = document.querySelector("#allBtn");
+let $woodBtn = document.querySelector("#woodBtn");
+let $handlesBtn = document.querySelector("#handlesBtn");
+let $hingesBtn = document.querySelector("#hingesBtn");
+let $accessoriesBtn = document.querySelector("#accessoriesBtn");
+let $screwsBtn = document.querySelector("#screwsBtn");
+
+$allBtn.addEventListener("click", function () {
+  openCategory("all");
+});
+
+$woodBtn.addEventListener("click", function () {
+  openCategory("wood");
+});
+
+$handlesBtn.addEventListener("click", function () {
+  openCategory("handles");
+});
+
+$hingesBtn.addEventListener("click", function () {
+  openCategory("hinges");
+});
+
+$accessoriesBtn.addEventListener("click", function () {
+  openCategory("accessories");
+});
+
+$screwsBtn.addEventListener("click", function () {
+  openCategory("screws");
+});

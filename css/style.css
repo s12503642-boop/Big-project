@@ -132,4 +132,52 @@ header h1 {
   outline: 3px solid #a07855;
   outline-offset: 2px;
 }
+/* ---jana s work------- filter buttons and search -----
+----- */
 
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin: 0 auto 30px;
+}
+
+.filters button {
+  padding: 8px 18px;
+  border: 1px solid #d8c8b4;
+  border-radius: 8px;
+  background: #f7f4ef;
+  color: #5a4636;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.filters button:hover,
+.filters button.active {
+  background: #795b40;
+  color: #ffffff;
+}
+
+.filters input {
+  padding: 8px 14px;
+  border: 1px solid #d8c8b4;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #5a4636;
+  font-size: 0.95rem;
+  min-width: 200px;
+}
+
+.filters button:focus,
+.filters input:focus {
+  outline: 2px solid #a07855;
+  outline-offset: 2px;
+}
+
+.empty {
+  text-align: center;
+  font-size: 1rem;
+  color: #5a4636;
+}
