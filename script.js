@@ -35,14 +35,6 @@ for (let i = 0; i < products.length; i++) {
 
 
 
-
-
-
-
-  
-  $card.appendChild($img);
-  $card.appendChild($name);
-  $shop.appendChild($card);}
 // Jana's Work: Search and Filter Functions
 function openCategory(category) {
   window.location.href = "products.html?category=" + category;
@@ -79,3 +71,8 @@ $accessoriesBtn.addEventListener("click", function () {
 $screwsBtn.addEventListener("click", function () {
   openCategory("screws");
 });
+
+
+$card.appendChild($img);
+  $card.appendChild($name);
+  $shop.appendChild($card);}
