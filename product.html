@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Details | QUDS Raw Materials</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="product-view-body">
+
+  <header class="top-header">
+    <a href="index.html" class="back-btn" aria-label="Back to shop">&lt;</a>
+    <h1 class="brand-title">QUDS Raw Materials</h1>
+    <div class="cart-info" aria-label="Shopping Cart">
+      <div class="cart-icon">
+        <img src="images/shopping-cart-line.jpeg" alt="Cart">
+        <span id="count">0</span>
+      </div>
+      <p id="total">Total: 0 ₪</p>
+    </div>
+  </header>
+
+  <main class="product-page">
+    <section class="gallery" aria-label="Product Images">
+      <div class="main-img-frame">
+        <img id="mainImg" src="" alt="Product image">
+      </div>
+      <div id="thumbs" class="thumbs-row"></div>
+    </section>
+
+    <section class="details" aria-label="Product Details">
+      <h2 id="name"></h2>
+      <p id="price" class="price"></p>
+      <p id="desc" class="desc"></p>
+      <button id="addBtn" class="add-cart-btn" type="button">
+        <span>Add to cart</span>
+      </button>
+    </section>
+  </main>
+
+  <nav class="bottom-nav" aria-label="Main Navigation">
+    <a href="index.html" class="nav-item">
+      <span class="nav-icon">⌂</span>
+      <span>home</span>
+    </a>
+    <a href="cart.html" class="nav-item">
+      <span class="nav-icon">🛒</span>
+      <span>cart</span>
+    </a>
+    <a href="categories.html" class="nav-item active">
+      <span class="nav-icon">⊞</span>
+      <span>Categories</span>
+    </a>
+    <a href="account.html" class="nav-item">
+      <span class="nav-icon">👤</span>
+      <span>profile</span>
+    </a>
+  </nav>
+
+  <script src="products.js"></script>
+  <script src="product.js"></script>
+</body>
+</html>
